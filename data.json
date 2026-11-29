@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:06:56.395Z",
+  "updatedAt": "2026-11-29T22:35:46.365Z",
   "fromDate": "2026-05-29",
   "toDate": "2026-11-29",
   "transactions": [
@@ -29089,6 +29089,13 @@
       "rate": 7
     },
     {
+      "date": "2026-11-29",
+      "currency": "USD",
+      "duration": "6 Month",
+      "volume": 175500,
+      "rate": 7
+    },
+    {
       "date": "2026-05-30",
       "currency": "USD",
       "duration": "12 Month",
@@ -31551,6 +31558,13 @@
       "duration": "24 Month",
       "volume": 35000,
       "rate": 7
+    },
+    {
+      "date": "2026-11-29",
+      "currency": "USD",
+      "duration": "24 Month",
+      "volume": 187000,
+      "rate": 7
     }
   ],
   "weekly": [
@@ -33974,9 +33988,9 @@
       "week": "2026-11-23",
       "currency": "USD",
       "duration": "6 Month",
-      "avgRate": 7.107142857142857,
-      "volume": 541500,
-      "count": 7
+      "avgRate": 7.09375,
+      "volume": 717000,
+      "count": 8
     },
     {
       "week": "2026-11-23",
@@ -33990,9 +34004,9 @@
       "week": "2026-11-23",
       "currency": "USD",
       "duration": "24 Month",
-      "avgRate": 7.5,
-      "volume": 81500,
-      "count": 4
+      "avgRate": 7.4,
+      "volume": 268500,
+      "count": 5
     }
   ]
 }
