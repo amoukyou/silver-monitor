@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:01:00.821Z",
+  "updatedAt": "2026-12-05T16:56:25.021Z",
   "fromDate": "2026-06-05",
   "toDate": "2026-12-05",
   "transactions": [
@@ -20983,6 +20983,27 @@
       "rate": 3.75
     },
     {
+      "date": "2026-12-05",
+      "currency": "SGD",
+      "duration": "6 Month",
+      "volume": 9000,
+      "rate": 3.75
+    },
+    {
+      "date": "2026-12-05",
+      "currency": "SGD",
+      "duration": "6 Month",
+      "volume": 19000,
+      "rate": 5
+    },
+    {
+      "date": "2026-12-05",
+      "currency": "SGD",
+      "duration": "6 Month",
+      "volume": 13500,
+      "rate": 4.5
+    },
+    {
       "date": "2026-06-08",
       "currency": "SGD",
       "duration": "12 Month",
@@ -27451,6 +27472,13 @@
       "rate": 6
     },
     {
+      "date": "2026-12-05",
+      "currency": "USD",
+      "duration": "1 Month",
+      "volume": 18500,
+      "rate": 6
+    },
+    {
       "date": "2026-06-09",
       "currency": "USD",
       "duration": "6 Month",
@@ -31544,6 +31572,27 @@
       "duration": "24 Month",
       "volume": 105000,
       "rate": 6.75
+    },
+    {
+      "date": "2026-12-05",
+      "currency": "USD",
+      "duration": "24 Month",
+      "volume": 23500,
+      "rate": 7
+    },
+    {
+      "date": "2026-12-05",
+      "currency": "USD",
+      "duration": "24 Month",
+      "volume": 23500,
+      "rate": 7
+    },
+    {
+      "date": "2026-12-05",
+      "currency": "USD",
+      "duration": "24 Month",
+      "volume": 23500,
+      "rate": 7
     }
   ],
   "weekly": [
@@ -33928,8 +33977,8 @@
       "currency": "SGD",
       "duration": "6 Month",
       "avgRate": 4.416666666666667,
-      "volume": 689500,
-      "count": 18
+      "volume": 731000,
+      "count": 21
     },
     {
       "week": "2026-11-30",
@@ -33951,9 +34000,9 @@
       "week": "2026-11-30",
       "currency": "USD",
       "duration": "1 Month",
-      "avgRate": 6.3522727272727275,
-      "volume": 1300000,
-      "count": 22
+      "avgRate": 6.336956521739131,
+      "volume": 1318500,
+      "count": 23
     },
     {
       "week": "2026-11-30",
@@ -33975,9 +34024,9 @@
       "week": "2026-11-30",
       "currency": "USD",
       "duration": "24 Month",
-      "avgRate": 6.8125,
-      "volume": 242500,
-      "count": 4
+      "avgRate": 6.892857142857143,
+      "volume": 313000,
+      "count": 7
     }
   ]
 }
