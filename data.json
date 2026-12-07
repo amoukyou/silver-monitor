@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T22:42:32.753Z",
-  "fromDate": "2026-06-06",
-  "toDate": "2026-12-06",
+  "updatedAt": "2026-12-07T07:23:15.982Z",
+  "fromDate": "2026-06-07",
+  "toDate": "2026-12-07",
   "transactions": [
     {
       "date": "2026-06-11",
@@ -1614,13 +1614,6 @@
       "rate": 6.75
     },
     {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "1 Month",
-      "volume": 26000,
-      "rate": 5
-    },
-    {
       "date": "2026-06-07",
       "currency": "SGD",
       "duration": "1 Month",
@@ -1640,27 +1633,6 @@
       "duration": "1 Month",
       "volume": 5000,
       "rate": 4.75
-    },
-    {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "1 Month",
-      "volume": 26000,
-      "rate": 5
-    },
-    {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "1 Month",
-      "volume": 54500,
-      "rate": 4.25
-    },
-    {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "1 Month",
-      "volume": 9500,
-      "rate": 4
     },
     {
       "date": "2026-06-07",
@@ -16706,20 +16678,6 @@
       "rate": 3.5
     },
     {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "6 Month",
-      "volume": 70000,
-      "rate": 4.25
-    },
-    {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "6 Month",
-      "volume": 185500,
-      "rate": 4.75
-    },
-    {
       "date": "2026-06-07",
       "currency": "SGD",
       "duration": "6 Month",
@@ -20962,6 +20920,13 @@
       "rate": 4.5
     },
     {
+      "date": "2026-12-07",
+      "currency": "SGD",
+      "duration": "6 Month",
+      "volume": 26000,
+      "rate": 4.5
+    },
+    {
       "date": "2026-06-08",
       "currency": "SGD",
       "duration": "12 Month",
@@ -22803,18 +22768,11 @@
       "rate": 5
     },
     {
-      "date": "2026-06-06",
+      "date": "2026-12-07",
       "currency": "SGD",
-      "duration": "24 Month",
-      "volume": 80000,
+      "duration": "12 Month",
+      "volume": 87500,
       "rate": 5
-    },
-    {
-      "date": "2026-06-06",
-      "currency": "SGD",
-      "duration": "24 Month",
-      "volume": 29000,
-      "rate": 5.5
     },
     {
       "date": "2026-06-09",
@@ -31546,25 +31504,17 @@
       "week": "2026-06-01",
       "currency": "SGD",
       "duration": "1 Month",
-      "avgRate": 5.020833333333333,
-      "volume": 1633500,
-      "count": 24
+      "avgRate": 5.1125,
+      "volume": 1517500,
+      "count": 20
     },
     {
       "week": "2026-06-01",
       "currency": "SGD",
       "duration": "6 Month",
-      "avgRate": 5.279411764705882,
-      "volume": 2289500,
-      "count": 17
-    },
-    {
-      "week": "2026-06-01",
-      "currency": "SGD",
-      "duration": "24 Month",
-      "avgRate": 5.25,
-      "volume": 109000,
-      "count": 2
+      "avgRate": 5.383333333333334,
+      "volume": 2034000,
+      "count": 15
     },
     {
       "week": "2026-06-01",
@@ -33957,6 +33907,22 @@
       "avgRate": 6.892857142857143,
       "volume": 313000,
       "count": 7
+    },
+    {
+      "week": "2026-12-07",
+      "currency": "SGD",
+      "duration": "6 Month",
+      "avgRate": 4.5,
+      "volume": 26000,
+      "count": 1
+    },
+    {
+      "week": "2026-12-07",
+      "currency": "SGD",
+      "duration": "12 Month",
+      "avgRate": 5,
+      "volume": 87500,
+      "count": 1
     }
   ]
 }
