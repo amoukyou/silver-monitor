@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T12:47:04.314Z",
+  "fetchedAt": "2026-12-16T22:57:55.637Z",
   "USD": {
     "source": "U.S. Treasury Daily Yield Curve",
     "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/",
@@ -15,7 +15,7 @@
   "EUR": {
     "source": "ECB Deposit Facility Rate",
     "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
-    "date": "29 October 2026",
+    "date": "17 December 2026",
     "note": "ECB政策利率，适用于所有期限（非商业银行定存利率）",
     "rates": {
       "1 Month": 2.5,
@@ -27,7 +27,7 @@
   "SGD": {
     "source": "HSBC Singapore SGD Fixed Deposit",
     "sourceUrl": "https://www.hsbc.com.sg/accounts/products/time-deposit/",
-    "date": "2026-12-13",
+    "date": "2026-12-16",
     "note": "HSBC新加坡标准定存利率（促销利率，最低存款要求不同）",
     "rates": {
       "6 Month": 1.8,
